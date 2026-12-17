@@ -13,3 +13,10 @@
 
 工具链为 Lean 4.19.0 及同版本 Mathlib。最终公理审计仅使用 Lean 标准的 propext、Classical.choice 和 Quot.sound。运行验收脚本，不要只运行 lake build。
 
+
+
+## 正式下载
+
+请从 [v1.0.0 发布页](https://github.com/Cookie-Qr/mathproof/releases/tag/v1.0.0) 下载。完整目录和上述路径都在 [源码包（76 个文件）](https://github.com/Cookie-Qr/mathproof/releases/download/v1.0.0/mathproof-public-source-v2.zip) 里；不要用 GitHub 自动生成的 Source code ZIP 替代。
+
+另附 [中文讲解视频（MP4）](https://github.com/Cookie-Qr/mathproof/releases/download/v1.0.0/mathproof-explainer-zh.mp4) 和 [中文字幕（SRT）](https://github.com/Cookie-Qr/mathproof/releases/download/v1.0.0/mathproof-explainer-zh.srt)。
