@@ -1,0 +1,17 @@
+# Local execution, caches and private artefacts (not release sources)
+/Environment/
+/Iteration/logs/
+/Iteration/experiments/
+/Iteration/reference/
+**/.lake/
+**/.git/
+**/__pycache__/
+*.olean
+*.ilean
+*.log
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+
