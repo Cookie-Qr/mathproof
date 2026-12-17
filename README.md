@@ -1,3 +1,5 @@
+> **直接在线阅读（无需下载）**：[Lean 源码目录](Iteration/lean) · [完整构造](Iteration/lean/Complete.lean) · [最终定理与公理审计](Iteration/lean/Audit.lean) · [中文自然语言证明](ProofExplainer/自然语言证明.md) · [复验说明](ProofExplainer/跨环境复验.md)
+
 # 正整数迭代方程的 Lean 4 构造证明
 
 证明存在正整数上的单射 f，使任意正整数 a,b 满足
