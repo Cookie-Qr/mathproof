@@ -1,0 +1,6 @@
+name = "Iteration"
+version = "0.1.0"
+defaultTargets = ["Iteration"]
+
+[[lean_lib]]
+name = "Iteration"
